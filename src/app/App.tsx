@@ -329,8 +329,8 @@ export default function App() {
 
   return (
     <div
-      className="flex flex-col bg-gray-50 w-full h-screen overflow-hidden"
-      style={{ fontFamily: "'Golos Text', system-ui, sans-serif" }}
+      className="flex flex-col bg-gray-50 w-full overflow-hidden"
+style={{ fontFamily: "'Golos Text', system-ui, sans-serif", height: "100dvh" }}
     >
       <div
         ref={scrollRef}
